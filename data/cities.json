@@ -1,0 +1,9 @@
+{
+  "gurgaon": { "name": "Gurugram", "magicbricks": "gurgaon", "bbox": [28.33, 76.88, 28.55, 77.16], "center": [77.065, 28.425], "zoom": 12.4 },
+  "bangalore": { "name": "Bengaluru", "magicbricks": "bangalore", "bbox": [12.80, 77.40, 13.20, 77.80], "center": [77.60, 12.97], "zoom": 11.4 },
+  "mumbai": { "name": "Mumbai", "magicbricks": "mumbai", "bbox": [18.89, 72.77, 19.30, 73.05], "center": [72.88, 19.08], "zoom": 11.4 },
+  "ahmedabad": { "name": "Ahmedabad", "magicbricks": "ahmedabad", "bbox": [22.90, 72.40, 23.15, 72.70], "center": [72.545, 23.02], "zoom": 11.4, "metro": true },
+  "surat": { "name": "Surat", "magicbricks": "surat", "bbox": [21.05, 72.70, 21.30, 72.95], "center": [72.83, 21.17], "zoom": 11.6 },
+  "vadodara": { "name": "Vadodara", "aliases": ["baroda"], "magicbricks": "vadodara", "bbox": [22.20, 73.05, 22.42, 73.30], "center": [73.18, 22.31], "zoom": 11.8 },
+  "rajkot": { "name": "Rajkot", "magicbricks": "rajkot", "bbox": [22.20, 70.70, 22.40, 70.90], "center": [70.80, 22.30], "zoom": 12.0 }
+}
